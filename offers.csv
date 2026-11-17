@@ -1,0 +1,12 @@
+offer_id,campaign,brand,gender,garment_type,headline,price,cta
+o01,homepage-hero,falcon,men,running-shoe,Built for your fastest mile,20% off,Shop now
+o02,retargeting,falcon,men,running-shoe,Still thinking it over?,Free shipping,Shop now
+o03,new-arrivals,falcon,women,running-shoe,Light on your feet,New season,Shop now
+o04,trail-launch,zephyr,men,trail-shoe,Grip for every trail,15% off,Shop now
+o05,winter-sale,aurora,women,jacket,Warmth without the weight,30% off,Shop now
+o06,gift-guide,aurora,women,jacket,The gift that keeps warm,Gift-ready,Shop now
+o07,new-arrivals,aurora,men,hoodie,Your new everyday layer,New season,Shop now
+o08,bundle,nova,unisex,t-shirt,Basics that last,3 for $45,Shop now
+o09,summer-sale,nova,unisex,t-shirt,Made for warm days,25% off,Shop now
+o10,new-arrivals,nova,men,shorts,Move freely,New season,Shop now
+o11,trail-launch,zephyr,women,trail-shoe,Grip for every trail,15% off,Shop now

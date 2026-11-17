@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "figma": { "type": "http", "url": "https://mcp.figma.com/mcp" },
+    "imagekit_dam": { "type": "http", "url": "https://imagekit.io/mcp/dam" },
+    "imagekit_devtools": { "type": "http", "url": "https://devtools-mcp.imagekit.io/mcp" }
+  }
+}
