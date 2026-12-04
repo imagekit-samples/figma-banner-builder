@@ -126,11 +126,23 @@ network calls.
 ### 7. Warm the banners and look at them
 
 ```bash
-python3 .claude/skills/figma-banner-builder/scripts/warm_banners.py --banners <output folder>/banners.csv --save-dir <output folder>/images
+python3 .claude/skills/figma-banner-builder/scripts/warm_banners.py --banners <output folder>/banners.csv --save-dir <output folder>/images --frame <output folder>/frame.xml
 ```
 
 A banner's first fetch can take 10 seconds or more while ImageKit
-removes backgrounds. Re-run until it reports every banner ready. Then
+removes backgrounds. Re-run until it reports every banner ready.
+
+With `--frame`, the script also checks that every banner has the frame's
+pixel size. A layer that is too big for the frame, such as a headline that
+does not fit, makes ImageKit grow the canvas, so a banner marked
+`WRONG SIZE` has a broken layout. Open it, say what is wrong and report it
+as a failure. Do not edit its URL.
+
+A banner marked `BLACK BOX` came back as a JPEG even though its URL
+removes a background, so the removed areas render solid black. Report it
+as a failure too.
+
+These checks do not replace looking. Then
 open saved images, at least one per offer, and check: product inside its
 slot and not cropped, logo legible, text inside the frame.
 
